@@ -1,138 +1,99 @@
-// home.js
 
-// --------------------
-// Abstract DOMComponent
-// --------------------
-class DOMComponent {
-    constructor(selector) {
-        if (new.target === DOMComponent) {
-            throw new Error('DOMComponent is abstract!');
-        }
-        this.element = document.querySelector(selector);
-    }
+function scrollWithOffset(target, offset) {
+    if (!target) return;
 
-    exists() {
-        return !!this.element;
-    }
+    const position =
+        target.getBoundingClientRect().top +
+        window.pageYOffset -
+        offset;
+
+    window.scrollTo({
+        top: position,
+        behavior: 'smooth'
+    });
 }
 
-// --------------------
-// Strategy Pattern for scrolling
-// --------------------
-class ScrollStrategy {
-    scroll(target) {
-        throw new Error('scroll() must be implemented');
-    }
+function scrollInto(target) {
+    if (!target) return;
+
+    target.scrollIntoView({
+        behavior: 'smooth'
+    });
 }
 
-class SmoothScrollOffset extends ScrollStrategy {
-    constructor(offset) {
-        super();
-        this.offset = offset;
-    }
 
-    scroll(target) {
-        if (!target) return;
-        const position = target.getBoundingClientRect().top + window.scrollY - this.offset;
-        window.scrollTo({ top: position, behavior: 'smooth' });
-    }
-}
+function initNavLinks() {
+    const navLinksData = [
+        ['#goToAbout', 'about', false],
+        ['#goToAbout2', 'about', false],
+        ['#goToFeatures', 'features', false],
+        ['#goToFeatures2', 'features', false],
+        ['#goToUsage', 'usage', false],
+        ['#goToUsage2', 'usage', false],
+        ['#goToTeam', 'team', false],
+        ['#goToTeam2', 'team', false],
+        ['#goToAchievements', 'achievements', true],
+        ['#goToAchievements2', 'achievements', true]
+    ];
 
-class SmoothScrollIntoView extends ScrollStrategy {
-    scroll(target) {
-        if (!target) return;
-        target.scrollIntoView({ behavior: 'smooth' });
-    }
-}
+    const offset = window.innerHeight * 0.25;
 
-// --------------------
-// Scroller using Strategy
-// --------------------
-class Scroller {
-    constructor(strategy) {
-        this.strategy = strategy;
-    }
+    navLinksData.forEach(([selector, targetId, useOffset]) => {
+        const element = document.querySelector(selector);
+        if (!element) return;
 
-    scrollTo(target) {
-        this.strategy.scroll(target);
-    }
+        element.addEventListener('click', (e) => {
+            e.preventDefault();
 
-    setStrategy(strategy) {
-        this.strategy = strategy;
-    }
-}
+            const target = document.getElementById(targetId);
+            if (!target) return;
 
-// --------------------
-// NavLink component
-// --------------------
-class NavLink extends DOMComponent {
-    constructor(selector, targetId, scroller, useOffset = false) {
-        super(selector);
-        this.targetId = targetId;
-        this.scroller = scroller;
-
-        if (!this.exists()) return;
-
-        // choose strategy dynamically
-        this.scroller.setStrategy(
-            useOffset ? new SmoothScrollOffset(this.scroller.offset) : new SmoothScrollIntoView()
-        );
-
-        this.bindClick();
-    }
-
-    bindClick() {
-        this.element.addEventListener('click', () => {
-            const target = document.getElementById(this.targetId);
-            this.scroller.scrollTo(target);
+            if (useOffset) {
+                scrollWithOffset(target, offset);
+            } else {
+                scrollInto(target);
+            }
         });
-    }
+    });
 }
 
-// --------------------
-// ExternalLink component
-// --------------------
-class ExternalLink extends DOMComponent {
-    constructor(selector, url) {
-        super(selector);
-        this.url = url;
-        if (!this.exists()) return;
-        this.bindClick();
-    }
 
-    bindClick() {
-        this.element.addEventListener('click', () => window.open(this.url, '_blank'));
-    }
+
+function initExternalLinks() {
+    const links = [
+        ['#ivandic', 'https://www.linkedin.com/in/marin-ivandic-246b0953/?originalSubdomain=hr'],
+        ['#stepinac', 'https://www.linkedin.com/in/ivan-stepinac-a1a5ab318/?originalSubdomain=hr'],
+        ['#purar', 'https://www.linkedin.com/in/mihael-purar-927993241/']
+    ];
+
+    links.forEach(([selector, url]) => {
+        const element = document.querySelector(selector);
+        if (!element) return;
+
+        element.addEventListener('click', () => {
+            window.open(url, '_blank');
+        });
+    });
 }
 
-// --------------------
-// Initialize
-// --------------------
-const scroller = new Scroller(new SmoothScrollOffset(window.innerHeight * 0.25));
 
-const navLinksData = [
-    ['#goToAbout', 'about', false],
-    ['#goToAbout2', 'about', false],
-    ['#goToFeatures', 'features', false],
-    ['#goToFeatures2', 'features', false],
-    ['#goToUsage', 'usage', false],
-    ['#goToUsage2', 'usage', false],
-    ['#goToTeam', 'team', false],
-    ['#goToTeam2', 'team', false],
-    ['#goToAchievements', 'achievements', true],
-    ['#goToAchievements2', 'achievements', true]
-];
 
-navLinksData.forEach(([selector, targetId, useOffset]) => new NavLink(selector, targetId, scroller, useOffset));
+function initHashScroll() {
+    const hash = window.location.hash;
+    if (!hash) return;
 
-new ExternalLink('#ivandic', 'https://www.linkedin.com/in/marin-ivandic-246b0953/?originalSubdomain=hr');
-new ExternalLink('#stepinac', 'https://www.linkedin.com/in/ivan-stepinac-a1a5ab318/?originalSubdomain=hr');
-new ExternalLink('#purar', 'https://www.linkedin.com/in/mihael-purar-927993241/');
+    const target = document.querySelector(hash);
+    if (!target) return;
+
+    setTimeout(() => {
+        scrollInto(target);
+    }, 100);
+}
+
+
 
 window.addEventListener('load', () => {
-    const hash = window.location.hash;
-    if (hash) {
-        const target = document.querySelector(hash);
-        if (target) new SmoothScrollIntoView().scroll(target);
-    }
+    initNavLinks();
+    initExternalLinks();
+    initHashScroll();
 });
