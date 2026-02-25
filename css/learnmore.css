@@ -1,0 +1,336 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+body{
+    background-color: #F5F5F5;
+}
+section:not(:first-of-type){
+    margin-bottom: 50px;
+}
+button{
+    cursor: pointer;
+    background-color: #F5F5F5;
+    
+}
+h1{
+    font-size: 50px;
+    color: #207F61;
+    margin-bottom: 20px;
+}
+h4{
+    color: #161929;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+p{
+    color: #64748B;
+    font-size: 20px;
+}
+.container{
+padding: 20px 100px 0px 100px;
+}
+.container2{
+    padding: 20px 20px 0px 20px; 
+}
+header{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    color: #64748B;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #c7c3c331;
+    margin-bottom: 50px;
+}
+header nav ul{
+    gap: 50px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+header li{
+    cursor: pointer;
+}
+header img{ 
+    max-height: 30px;
+    cursor: pointer;
+}
+.buy-now-button{
+    border:none ;
+    border-radius: 10px;
+    height:40px;
+    width: 170px;
+    color: white;
+    background-color: #207F61;
+    
+}
+.buy-now-button:hover{
+    background-color: #14b481;
+    scale: 105%;
+    transition: scale 0.5s;
+
+
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    height: 70vh;
+    
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    align-items: center;
+
+}
+.about img{
+    height: 350px;
+    border-radius: 10px;
+}
+.flex .left{
+    width: 50%;
+
+}.flex .left p{
+    margin-bottom: 15px;
+
+}
+
+.features{
+    
+    background: linear-gradient(25deg, #14b481 0%, #207F61 80%);
+
+}
+.features-intro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}   
+.features-intro h1{
+    color: #161929;
+    padding-top: 15px;
+}
+.features-intro p{
+    color: #161929;
+}
+.realtimecommunication{
+    background: linear-gradient(35deg, #14b481 3%, #207F61 90%);
+
+
+}
+.features p{
+    color: #fff;
+    line-height: 25px;
+}
+.features div{
+    padding-bottom: 30px;
+}
+
+.features img{
+    height: 350px;
+    border-radius: 10px;
+    -webkit-box-shadow: 0px 0px 5px 0px rgba(25, 47, 154, 0.75);
+-moz-box-shadow: 0px 0px 5px 0px rgba(27, 40, 124, 0.75);
+box-shadow: 0px 0px 5px 0px rgba(22, 55, 163, 0.75);
+}
+
+.sltranslate{
+    background: linear-gradient(35deg,#207F61 3%, #14b481 90% );
+
+
+}
+
+
+
+.buy-now{
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 0;
+
+}
+.buy-now-left h1{
+    color:#207F61;
+    font-size: 30px;
+    padding-bottom: 15px;
+}
+.buy-now p{
+    padding-bottom: 50px;
+}
+.buy-now-left button{
+    width: 140px;
+    border-radius: 5px;
+}
+.buy-now-right{
+    width: 35%;
+}
+.buy-now-right img{
+    height: 400px;
+
+}
+@media only screen and (min-width:2056px){
+    .container {
+        padding: 20px 300px 0px 300px;
+    }
+    header img {
+        max-height: 40px;
+        cursor: pointer;
+    }
+    header li {
+        font-size: 20px;
+        cursor: pointer;
+    }
+    .buy-now-button {
+        border: none;
+        border-radius: 10px;
+        height: 60px;
+        width: 200px;
+        color: white;
+        background-color: #207F61;
+        font-size: 17px;
+    }
+    header {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        color: #64748B;
+        font-size: 17px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid #c7c3c331;
+    }
+    .about img {
+        height: 500px;
+        border-radius: 10px;
+    }
+    h1 {
+        font-size: 70px;
+        color: #207F61;
+    }
+    p {
+        color: #64748B;
+        font-size: 30px;
+        padding-bottom: 25px;
+    }
+    .features p {
+        color: #fff;
+        line-height: 35px;
+    }
+    .features img{
+
+            height: 500px;
+    }
+    h4 {
+        color: #161929;
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+    .buy-now-left button {
+        width: 200px;
+        border-radius: 5px;
+    }
+}
+@media only screen and (min-width: 1920px) {
+    .about {
+        display: flex;
+        padding-top: 100px;
+        flex-direction: column;
+        gap: 30px;
+        height: 60vh;
+    }
+
+}
+@media only screen and (max-width:1024px){
+    .flex {
+        display: flex;
+        justify-content: space-between;
+        gap: 50px;
+        flex-direction: column;
+        align-items: center;
+    }
+    h1 {
+        font-size: 40px;
+        color: #207F61;
+        margin-bottom: 20px;
+    }
+    .about-left p {
+        padding-top: 30px;
+        font-size: 20px;
+        padding-bottom: 30px;
+    }
+    .about {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        height: 100%;
+    }
+    .flex .left {
+        width: 100%;
+}
+.columnreverse{
+    flex-direction: column-reverse;
+}
+}
+@media only screen and (max-width:768px){
+    h1 {
+        font-size: 40px;
+        color: #207F61;
+        margin-bottom: 20px;
+    }
+    .container {
+        padding: 20px 50px 0px 50px;
+    }
+    .buy-now{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+    .buy-now-right{
+        padding-top: 50px;
+        display: flex;
+        justify-content: center;
+
+    }
+}
+@media only screen and (max-width:425px){
+    .features img {
+        height: auto;
+        border-radius: 10px;
+        -webkit-box-shadow: 0px 0px 5px 0px rgba(25, 47, 154, 0.75);
+        -moz-box-shadow: 0px 0px 5px 0px rgba(27, 40, 124, 0.75);
+        box-shadow: 0px 0px 5px 0px rgba(22, 55, 163, 0.75);
+        overflow: hidden;
+        width: 100%;
+    
+}
+.about img {
+    height: auto;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.buy-now-right img {
+    height: 350px;
+}
+}
+@media only screen and (max-width:375px){
+    p{
+        font-size: 19px;
+    }
+}
+@media only screen and (max-width:320px){
+    h1{
+        font-size: 35px;
+    }
+    p{
+        font-size: 18px;
+    }
+}

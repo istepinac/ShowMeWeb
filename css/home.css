@@ -1,0 +1,1387 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+
+}
+body{
+    background-color: #F5F5F5;
+
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+}
+button{
+    cursor: pointer;
+    background-color: #F5F5F5;
+    
+}
+section{
+    margin-bottom: 80px;
+}
+h1{
+    font-size: 50px;
+    color: #207F61;
+}
+p{
+    color: #64748B;
+    font-size: 20px;
+}
+.container{
+padding: 20px 100px 0px 100px;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    color: #64748B;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #c7c3c331;
+}
+header nav ul{
+    gap: 50px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+header li{
+    cursor: pointer;
+}
+header img{ 
+    max-height: 30px;
+    cursor: pointer;
+}
+.buy-now-button{
+    border:none ;
+    border-radius: 10px;
+    height:40px;
+    width: 170px;
+    color: white;
+    background-color: #207F61;
+    
+}
+.buy-now-button:hover{
+    background-color: #14b481;
+    scale: 105%;
+    transition: scale 0.5s;
+
+
+}
+.about{
+    display: flex;
+    flex-direction: row;
+}
+.about-left{
+    z-index: 1;
+}
+.about-left h1{
+    padding-top: 100px;
+  
+    
+}
+.about-left p{
+    padding-top: 30px;
+    font-size: 20px;
+    padding-bottom: 30px;
+}
+.about-right{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 0;
+}
+.about-right img{
+max-height: 600px;
+
+}
+.about-buttons{
+    display: flex;
+    gap: 30px;
+    align-items: centers;
+}
+
+.about-buttons button:nth-of-type(2){
+border: none;
+color: #64748B;
+font-size: 15px;
+}
+
+.socials{
+    padding-top: 100px;
+   gap: 30px;
+}
+.socials img{
+    cursor: pointer;
+}
+.features-top{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+
+}
+.features-left{
+    width: 100%;
+}
+.features-left img{
+    padding-left: 30px;
+}
+.features-right{
+     padding-top: 50px;
+}
+
+.features p{
+    padding-top: 30px;
+}
+.features-bottom{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+.features-bottom div{
+
+    max-width: 250px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 15px -7px rgba(128,123,128,1);
+
+ }
+.features-bottom p{
+
+    font-size: 13px;
+    padding: 15px 0px 30px 0px;
+}
+.features-bottom button{
+    border: none;
+    background-color: white;
+    color:#207F61 ;
+    font-size: 15px;
+}
+
+.features-bottom img{
+    height: 30px;
+    background-color: #ECECEC;
+    padding: 10px;
+    border-radius: 10px;
+}
+.features-bottom h5{
+    font-size: 15px;
+    padding: 15px 0px 15px 0px;
+}
+.usage{
+    z-index: 1;
+}
+.usage h1,.usage p{
+    text-align: center;
+}
+.usage h1{
+    padding: 0px 50px 20px 50px;
+
+}
+.usage p{
+max-width: 700px;
+margin: auto;
+padding-bottom: 30px;
+
+}
+
+.usage-cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+    max-width: 850px;
+    
+}
+.usage-cards img{
+    height: 70px;
+}
+.usage-cards div{
+    padding: 70px 50px;
+    border-radius: 10px;
+    flex: 1 1 30%; 
+    max-width: 30%; 
+    box-sizing: border-box; 
+    background-color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 2px 2px 15px -7px rgba(128,123,128,1);
+}
+.usage h5{
+    padding-top: 15px;
+    font-size: 15px;
+
+}
+.achievements-split
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.achievements-left{
+    padding-top: 50px;
+    width: 50%;
+}
+.achievements-right{
+    display: flex;
+    gap: 15px;
+    align-items: start;
+
+}
+
+.achievements-right span{
+color: #64748B;
+
+}
+.achievements-right img{
+    max-height: 250px;
+    padding-bottom: 15px;
+    border-radius: 10px;
+    
+}
+.achievements-right div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.achievements-right h3{
+    color:#207F61 ;
+}
+.team{
+    z-index: 1;
+}
+.team h1,.team p{
+    text-align: center;
+}
+.team h1{
+    padding: 0px 50px 20px 50px;
+
+}
+.team p{
+margin: auto;
+padding-bottom: 30px;
+
+}
+.team div p{
+    font-size: 15px;
+}
+.team-cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+    max-width: 850px;
+}
+
+.team-cards div img:first-of-type{
+    height: 150px;
+    border-radius: 100%; 
+    cursor:default;
+}
+.team-cards div{
+    padding: 70px 50px 20px 50px;
+    border-radius: 10px; 
+    box-sizing: border-box; 
+    background-color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+    background-color: #ffffff;;
+
+    box-shadow: 2px 2px 15px -7px rgba(128,123,128,1);
+
+}
+.team h5{
+    padding-top: 15px;
+    font-size: 20px;
+    color: black;
+    padding-bottom: 15px;
+
+
+}
+.linkedin{
+    max-height: 70px;
+}
+
+.buy-now{
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 0;
+
+}
+.buy-now-left h1{
+    color:#207F61;
+    font-size: 30px;
+    padding-bottom: 100px;
+}
+.buy-now-left button{
+    width: 160px;
+    border-radius: 5px;
+}
+.buy-now-right{
+    width: 35%;
+}
+.buy-now-right img{
+    height: 400px;
+
+}
+@media only screen and (min-width: 2560px) {
+    
+    h1 {
+
+        font-size: 70px;
+        color: #207F61;
+    }
+    .about-left p {
+        padding-top: 30px;
+        font-size: 40px;
+        padding-bottom: 30px;
+    }
+    .about-right img {
+        max-height: 800px;
+    }
+    .buy-now-button {
+        border: none;
+        border-radius: 10px;
+        height: 60px;
+        width: 200px;
+        color: white;
+        background-color: #207F61;
+        font-size: 17px;
+    }
+    header {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        color: #64748B;
+        font-size: 17px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid #c7c3c331;
+    }
+    header li {
+        font-size: 20px;
+        cursor: pointer;
+    }
+    header img {
+        max-height: 40px;
+        cursor: pointer;
+    }
+    .about-buttons button:nth-of-type(2) {
+        border: none;
+        color: #64748B;
+        font-size: 23px;
+    }
+    .socials img {
+        cursor: pointer;
+        height: 50px;
+    }
+    p {
+        color: #64748B;
+        font-size: 40px;
+        padding-bottom: 100px;
+    }
+    .container {
+        padding: 20px 300px 0px 300px;
+    }
+    .features-bottom h5 {
+        font-size: 20px;
+        padding: 15px 0px 15px 0px;
+    }
+    .features-bottom img {
+        height: 40px;
+        background-color: #ECECEC;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .features-bottom p {
+        font-size: 17px;
+        padding: 15px 0px 30px 0px;
+    }
+    .features-bottom button {
+        border: none;
+        background-color: white;
+        color: #207F61;
+        font-size: 17px;
+    }
+    .features-bottom div {
+        max-width: 250px;
+        background-color: white;
+        padding: 35px;
+        border-radius: 10px;
+        box-shadow: 2px 
+
+    }
+    .features-bottom {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+    }
+        .features-bottom div {
+            max-width: 400px;
+            background-color: white;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 2px;
+        }
+            .features-left img {
+                height: 480px;
+            }
+            .usage p {
+                max-width: none;
+                margin: auto;
+                padding-bottom: 30px;
+                padding-top: 15px;
+            }
+            .usage-cards {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                margin: auto;
+                justify-content: center;
+                gap: 30px;
+                align-items: center;
+                max-width: 1200px;
+            }
+            .usage-cards img {
+                height: 90px;
+            }
+            .usage h5 {
+                padding-top: 15px;
+                font-size: 20px;
+            }
+            .achievements-right img {
+                max-height: 300px;
+            }
+            .achievements-right h3 {
+                color: #207F61;
+                font-size: 23px;
+            }
+            .achievements-right span {
+                color: #64748B;
+                font-size: 17px;
+            }
+            .team-cards div img:first-of-type {
+                height: 200px;
+                border-radius: 100%;
+                cursor: default;
+            }
+            .team-cards {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                margin: auto;
+                justify-content: center;
+                gap: 30px;
+                align-items: center;
+                max-width: none;
+            }
+            .team h5 {
+                padding-top: 30px;
+                font-size: 26px;
+                color: black;
+                padding-bottom: 15px;
+            }
+            .team div p {
+                font-size: 17px;
+            }
+            .linkedin {
+                max-height: 90px;
+            }
+            .team-cards div {
+                padding: 90px 70px 40px 70px;}
+
+                .buy-now {
+                    display: flex;
+                    align-items: center;
+                    position: relative;
+                    z-index: 0;
+                    justify-content: space-between;
+                }
+                .buy-now-left h1 {
+                    color: #207F61;
+                    font-size: 40px;
+                    padding-bottom: 100px;
+                }
+                .buy-now-left button {
+                    width: 180px;
+                    border-radius: 5px;
+                }
+                .buy-now-right img {
+                    height: 570px;
+                }
+            
+
+}
+
+@media only screen and (max-width: 1920px) {
+    .container{
+        padding: 20px 100px 0px 100px;
+        }
+
+    .features-left img {
+        padding-left: 80px;
+    }
+    .about-right img {
+        /* margin-top: -30px; */
+        max-height: 700px;
+        padding-left: 100px;
+    }
+    
+    h1 {
+
+        color: #207F61;
+    }
+    .about-left p {
+        padding-top: 40px;
+
+        padding-bottom: 80px;
+    }
+    header li {
+        z-index: 1;
+    }
+    .about-left h1 {
+        padding-top: 130px;
+    }
+    .buy-now-button {
+        z-index: 1;
+    }
+    .features-left {
+        width: 50%;
+    }
+    .socials{
+        padding-top: 150px;
+       gap: 30px;
+    }
+
+.about-buttons button:nth-of-type(2) {
+    border: none;
+    color: #64748B;
+}
+.features-bottom div {
+    max-width: 315px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 15px -7px rgba(128, 123, 128, 1);
+}
+.features-bottom img {
+    height: 35px;
+    background-color: #ECECEC;
+    padding: 15px;
+    border-radius: 10px;
+}
+.features-bottom h5 {
+    font-size: 18px;
+    padding: 20px 0px 20px 0px;
+}
+.features-bottom p {
+    font-size: 17px;
+    padding: 15px 0px 30px 0px;
+}
+.features-bottom button {
+    border: none;
+    background-color: white;
+    color: #207F61;
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+.features-bottom {
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+}
+.usage p {
+    max-width: 1300px;
+    margin: auto;
+    padding-bottom: 40px;
+}
+
+.usage-cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    max-width: 850px;
+}
+.usage-cards div {
+    padding: 80px 60px;
+}
+.achievements-right img {
+    max-height: 255px;
+    padding-bottom: 15px;
+    border-radius: 10px;
+}
+.achievements-right h3 {
+    color: #207F61;
+    font-size: 19px;
+}
+.buy-now {
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 0;
+    justify-content: space-between;
+}
+.buy-now-right {
+    width: 25%;
+}
+.buy-now-right img {
+    height: 415px;
+}
+.buy-now-left button {
+    width: 160px;
+    border-radius: 5px;
+}
+}
+
+@media only screen and (max-width:1440px){
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+    }
+    body{
+        background-color: #F5F5F5;
+    }
+    button{
+        cursor: pointer;
+        background-color: #F5F5F5;
+        
+    }
+    section{
+        margin-bottom: 80px;
+    }
+    h1{
+        font-size: 50px;
+        color: #207F61;
+    }
+    p{
+        color: #64748B;
+        font-size: 20px;
+    }
+    .container{
+    padding: 20px 100px 0px 100px;
+    }
+    header{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        color: #64748B;
+        padding-bottom: 20px;
+        border-bottom: 2px solid #c7c3c331;
+    }
+    header nav ul{
+        gap: 50px;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+    }
+    header li{
+        cursor: pointer;
+    }
+    header img{ 
+        max-height: 30px;
+        cursor: pointer;
+    }
+    .buy-now-button{
+        border:none ;
+        border-radius: 10px;
+        height:40px;
+        width: 170px;
+        color: white;
+        background-color: #207F61;
+        
+    }
+    .about{
+        display: flex;
+        flex-direction: row;
+    }
+    .about-left{
+        z-index: 1;
+    }
+    .about-left h1{
+        padding-top: 100px;
+      
+        
+    }
+    .about-left p{
+        padding-top: 30px;
+        font-size: 20px;
+        padding-bottom: 30px;
+    }
+    .about-right{
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 0;
+    }
+    .about-right img{
+        max-height: 540px;
+    
+    }
+    .about-buttons{
+        display: flex;
+        gap: 30px;
+    }
+    
+    .about-buttons button:nth-of-type(2){
+    border: none;
+    color: #64748B;
+    font-size: 15px;
+    }
+    
+    .socials{
+        padding-top: 100px;
+       gap: 30px;
+    }
+    .socials img{
+        cursor: pointer;
+    }
+    .features-top{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        
+    
+    }
+    .features-left{
+        width: 100%;
+    }
+    .features-left img{
+        padding-left: 30px;
+    }
+    .features-right{
+         padding-top: 50px;
+    }
+    
+    .features p{
+        padding-top: 30px;
+    }
+    .features-bottom{
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+    }
+    .features-bottom div{
+    
+        max-width: 250px;
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 2px 2px 15px -7px rgba(128,123,128,1);
+    
+     }
+    .features-bottom p{
+    
+        font-size: 13px;
+        padding: 15px 0px 30px 0px;
+    }
+    .features-bottom button{
+        border: none;
+        background-color: white;
+        color:#207F61 ;
+        font-size: 15px;
+    }
+    
+    .features-bottom img{
+        height: 30px;
+        background-color: #ECECEC;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .features-bottom h5{
+        font-size: 15px;
+        padding: 15px 0px 15px 0px;
+    }
+    .usage{
+        z-index: 1;
+    }
+    .usage h1,.usage p{
+        text-align: center;
+    }
+    .usage h1{
+        padding: 0px 50px 20px 50px;
+    
+    }
+    .usage p{
+    max-width: 700px;
+    margin: auto;
+    padding-bottom: 30px;
+    
+    }
+    
+    .usage-cards{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin: auto;
+        justify-content: center;
+        gap: 15px;
+        align-items: center;
+        max-width: 850px;
+        
+    }
+    .usage-cards img{
+        height: 70px;
+    }
+    .usage-cards div{
+        padding: 70px 50px;
+        border-radius: 10px;
+        flex: 1 1 30%; 
+        max-width: 30%; 
+        box-sizing: border-box; 
+        background-color: white;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        box-shadow: 2px 2px 15px -7px rgba(128,123,128,1);
+    }
+    .usage h5{
+        padding-top: 15px;
+        font-size: 15px;
+    
+    }
+    .achievements-split
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .achievements-left{
+        padding-top: 50px;
+        width: 50%;
+    }
+    .achievements-right{
+        display: flex;
+        gap: 15px;
+        align-items: start;
+    
+    }
+    
+    .achievements-right span{
+    color: #64748B;
+    
+    }
+    .achievements-right img{
+        max-height: 250px;
+        padding-bottom: 15px;
+        border-radius: 10px;
+        
+    }
+    .achievements-right div{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .achievements-right h3{
+        color:#207F61 ;
+    }
+    .team{
+        z-index: 1;
+    }
+    .team h1,.team p{
+        text-align: center;
+    }
+    .team h1{
+        padding: 0px 50px 20px 50px;
+    
+    }
+    .team p{
+    margin: auto;
+    padding-bottom: 30px;
+    
+    }
+    .team div p{
+        font-size: 15px;
+    }
+    .team-cards{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin: auto;
+        justify-content: center;
+        gap: 15px;
+        align-items: center;
+        max-width: 850px;
+    }
+    
+    .team-cards div img:first-of-type{
+        height: 150px;
+        border-radius: 100%; 
+        cursor:default;
+    }
+    .team-cards div{
+        padding: 70px 50px 20px 50px;
+        border-radius: 10px; 
+        box-sizing: border-box; 
+        background-color: white;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        cursor: pointer;
+        background-color: #ffffff;;
+    
+        box-shadow: 2px 2px 15px -7px rgba(128,123,128,1);
+    
+    }
+    .team h5{
+        padding-top: 15px;
+        font-size: 20px;
+        color: black;
+        padding-bottom: 15px;
+    
+    
+    }
+    .linkedin{
+        max-height: 70px;
+    }
+    
+    .buy-now{
+        display: flex;
+        align-items: center;
+        position: relative;
+        z-index: 0;
+    
+    }
+    .buy-now-left h1{
+        color:#207F61;
+        font-size: 30px;
+        padding-bottom: 100px;
+    }
+    .buy-now-left button{
+        width: 160px;
+        border-radius: 5px;
+    }
+    .buy-now-right{
+        width: 35%;
+    }
+    .buy-now-right img{
+        height: 400px;
+    
+    }
+}
+@media only screen and (max-width:1024px){
+    .achievements-right {
+        display: flex;
+        gap: 15px;
+        flex-direction: column;
+        align-items: start;
+    }
+    h1 {
+        font-size: 40px;
+        color: #207F61;
+    }
+     p {
+
+        font-size: 19px;
+
+    }
+
+    
+    .about-right img {
+        max-height: 400px;
+        padding: 0px;
+        margin-top: -50px;
+    }
+    .features-bottom {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .features-bottom div {
+        max-width: 320px;
+    }
+    .features-left img {
+        margin-top: 50px;
+        padding-left: 30px;
+        height: 280px;
+    }
+}
+
+@media only screen and (max-width:768px){
+    section{
+        margin-bottom: 10px;
+    }
+    .container {
+        padding: 20px 50px 0px 50px;
+    }
+        .achievements-right {
+            display: flex;
+            gap: 15px;
+            flex-direction: column;
+            align-items: start;
+        }
+    
+    .achievements-split {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .about{
+        display: flex;
+        flex-direction: column;
+    }
+    .buy-now {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+        z-index: 0;
+    }
+    .buy-now-right{
+        padding-top: 30px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .buy-now-left{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .buy-now-left h1 {
+        color: #207F61;
+        text-align: center;
+        font-size: 30px;
+        padding-bottom: 40px;
+    }
+    .socials {
+        padding-top: 70px;
+        gap: 30px;
+    }
+    .about-right{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .about-right img {
+        max-height: 500px;
+        padding: 0px;
+    }
+    .features-left img {
+        padding-left: 0px;
+        height: 260px;
+        margin-top: 130px;
+    }
+    .features{
+        margin-top: -100px;
+    }
+    .features h1{
+        padding-left: 50px;
+    }
+    .features p {
+        padding-left: 50px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .features-bottom p{
+        padding: 0px;
+    }
+    .features-bottom{
+        flex-wrap: wrap;
+    }
+    .features-bottom div {
+        max-width: 275px;
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 2px 2px 15px -7px rgba(128, 123, 128, 1);
+    }
+    .usage{
+        padding-top: 50px;
+    }
+    .usage h5 {
+        padding-top: 15px;
+        font-size: 13px;
+    }
+    .usage-cards div {
+        padding: 70px 50px;
+        border-radius: 10px;
+        flex: 1 1 30%;
+        max-width: 35%;
+    }
+    .achievements{
+        text-align: center;
+        gap: 30px;
+    }
+    .achievements p{
+        padding-bottom: 30px;
+        padding-top: 30px;
+    }
+    .achievements span{
+        padding-bottom: 15px;
+    }
+    .buy-now {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+        z-index: 0;
+        padding-top: 50px;
+    }
+    
+}
+@media only screen and (max-width:425px){
+    .about-left h1 {
+        padding-top: 100px;
+        text-align: left;
+    }
+.features-top {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+}
+.features-top p {
+    padding-left: 0px;
+    padding-top: 30px;
+    padding-bottom: 0px;
+}
+.features h1{
+    padding-left: 0px;
+}
+.features-bottom p {
+    padding: 0px 0px 15px 0px;
+}
+.features-left{
+    display: flex;
+    justify-content: center;
+}
+.features-top img{
+    margin-top: 30px;
+}
+.about-right{
+        width: 100%; /* Set the width of the container */
+        height: 500px; /* Set the height of the container */
+        overflow: hidden; /* Hide any overflowed part of the image */
+        position: relative; /* Position relative for proper image positioning */
+        display: flex;
+}
+.about-right img{
+height: 75%;
+}
+.usage h1{
+    text-align: left;
+    padding-left: 0px;
+    font-size: 40px;
+    padding-right: 0px;
+}
+.usage p{
+    text-align: left;
+}
+.usage-cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    max-width: 850px;
+}
+.usage-cards div {
+    padding: 70px 50px;
+    border-radius: 10px;
+    flex: 1 1 30%;
+    max-width: 48%;
+}
+.usage-cards div {
+    height: 250px;
+    padding: 70px 50px;
+    border-radius: 10px;
+    flex: 1 1 30%;
+    max-width: 48%;
+}
+.achievements h1{
+    width: 100%;
+text-align: left;
+}
+.achievements {
+    text-align: left;
+    gap: 30px;
+}
+.achievements-split {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+    .achievements-left {
+        padding-top: 50px;
+        width: 100%;
+    }
+    .team h1 {
+        padding: 0px 00px 20px 00px;
+    }
+}
+@media only screen and (max-width:375px){
+.about-buttons {
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+.about-buttons {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.about-left h1{
+    text-align: center;
+    padding-top: 50px;
+}
+.about-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+.about-left p {
+    padding-top: 30px;
+    font-size: 20px;
+    padding-bottom: 60px;
+}
+.buy-now-right img {
+    height: auto;
+    width: 100%;
+}
+.usage-cards div {
+    height: 250px;
+    padding: 70px 50px;
+    border-radius: 10px;
+    flex: 1 1 30%;
+    max-width: 80%;
+}
+.about-right img {
+    height: 63%;
+}
+.features {
+    margin-top: -140px;
+}
+.achievements-right img {
+    max-height: 200px;
+    padding-bottom: 15px;
+    border-radius: 10px;
+}
+.achievements-right h3 {
+    color: #207F61;
+    font-size: 15px;
+}
+.achievements span{
+    font-size: 14px;
+}
+.buy-now-left h1 {
+    color: #207F61;
+    text-align: left;
+    font-size: 30px;
+    padding-bottom: 40px;
+}
+.features-left img {
+    padding-left: 0px;
+    height: 230px;
+
+}
+}
+@media only screen and (max-width:320px){
+h1{
+    font-size: 35px;
+}
+p{
+    font-size: 18px;
+}
+.about-left h1{
+    font-size: 35px;
+}
+.about-left p {
+    padding-top: 30px;
+    font-size: 18px;
+    padding-bottom: 60px;
+}
+header .buy-now-button {
+  display: none;
+}
+.usage h1 {
+    text-align: left;
+    padding-left: 0px;
+    font-size: 35px;
+    padding-right: 0px;
+}
+header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    color: #64748B;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #c7c3c331;
+}
+.about-right img {
+    height: 49%;
+    margin-top: -200px;
+}
+.features{
+    margin-top: -250px;
+}
+.features-left img {
+    padding-left: 0px;
+    height: 200px;
+}
+.achievements-right img {
+    max-height: 170px;
+    padding-bottom: 15px;
+
+}
+.achievements-right h3 {
+    color: #207F61;
+    font-size: 13px;
+}
+.team-cards div img:first-of-type {
+    height: 130px;
+    border-radius: 100%;
+    cursor: default;
+}
+.team-cards div {
+    padding: 50px 40px 20px 49px;
+}
+    .buy-now-left h1 {
+        color: #207F61;
+        text-align: left;
+        font-size: 35px;
+        padding-bottom: 40px;
+    }
+}

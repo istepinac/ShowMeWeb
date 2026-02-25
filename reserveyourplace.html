@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShowMe</title>
+    <link rel="stylesheet" href="css/reserveyourplace.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/header-responsive.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="fav/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="fav/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="fav/favicon-16x16.png">
+<link rel="manifest" href="fav/site.webmanifest">
+<link rel="mask-icon" href="fav/safari-pinned-tab.svg" color="#207f61">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+</head>
+</head>
+<body>
+    <section class="container">
+        <header>
+            <a href="index.html"><img src="images/logo.png" alt="ShowMe Logo"></a>
+            <nav>
+                <ul>
+                    <li id="goToAbout" onclick="goToAbout()">
+                        About
+                    </li>
+                    <li id="goToFeatures" onclick="goToFeatures()">Features</li>
+                    <li id="goToUsage" onclick="goToUsage()">Usage</li>
+                    <li id="goToAchievements" onclick="goToAchievements()">Achievements</li>
+                    <li id="goToTeam" onclick="goToTeam()">Team</li>
+            </nav>
+            <a href=""><button class="buy-now-button">Reserve your place!</button></a>
+        </header>
+        <div class="formdiv">
+            <h1>Reserve your spot on the ShowMe app and stay updated with the latest news and release date announcements.</h1>
+            <p>Apply the form so you can get notified about release date and progress of the ShowMe application.</p>
+            <div class="form">
+                <input id="email" placeholder="Email Address" type="email">
+                <button id="reserve">Reserve your place!</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Firebase and EmailJS Scripts -->   
+     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script type="module">
+        // Initialize Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyC3Aa05cq02YrwPx4iZT0H8ZDeBaks_9sg",
+            authDomain: "showme-4de6e.firebaseapp.com",
+            databaseURL: "https://showme-4de6e-default-rtdb.europe-west1.firebasedatabase.app",
+            projectId: "showme-4de6e",
+            storageBucket: "showme-4de6e.appspot.com",
+            messagingSenderId: "337775971836",
+            appId: "1:337775971836:web:9f1f4eeef8dc280986f679",
+            measurementId: "G-76FX5HE1BG"
+        };
+        
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+
+        // Function to validate email
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(String(email).toLowerCase());
+        }
+
+        // Function to check if email is already registered
+        async function isEmailRegistered(email) {
+            const docRef = db.collection("ShowMeWebReservations").doc(email);
+            const doc = await docRef.get();
+            return doc.exists; // Returns true if document exists, otherwise false
+        }
+
+        // Function to add email to Firestore
+        async function addEmailToFirestore(email) {
+            try {
+                await db.collection("ShowMeWebReservations").doc(email).set({
+                    email: email
+                });
+                alert("You have reserved your place!");
+            } catch (error) {
+                console.error("Error adding document: ", error);
+                alert("There was an error registering your email. Please try again later.");
+            }
+        }
+
+        // Function to handle email sending
+        function sendEmail() {
+            const email = document.getElementById('email').value;
+
+            const templateParams = {
+                email_id: email
+            };
+
+            emailjs.send('service_u5m1onm', 'template_f6f5p9q', templateParams)
+                .then(function(response) {
+                    console.log('SUCCESS!', response.status, response.text);
+
+                }, function(error) {
+                    console.log('FAILED...', error);
+
+                });
+        }
+
+        // Event listener for the "Reserve your place!" button
+        document.getElementById('reserve').addEventListener('click', async () => {
+            const emailInput = document.querySelector('input[type="email"]');
+            const email = emailInput.value.trim();
+
+            if (validateEmail(email)) {
+                const alreadyRegistered = await isEmailRegistered(email);
+                if (alreadyRegistered) {
+                    alert("Looks like you have already reserved your place :D");
+                } else {
+                    await addEmailToFirestore(email);
+                    sendEmail();
+                }
+            } else {
+                alert("Please enter a valid email address.");
+            }
+        });
+
+        // Initialize EmailJS with your User ID
+        emailjs.init("3SqkbcNOiTZ3hYW2l"); // Replace with your User ID
+    </script>
+      <footer class="container">
+        <div class="footer">
+            <div class="footer1">
+                <a href="index.html"><img src="images/logo.png" alt=""></a>
+                <p>Where signs are louder than words</p>
+            </div>
+            <div>
+                <h4>Quick links</h4>
+                <ul>
+                    <li onclick="goToAbout()">
+                        About
+                    </li>
+                    <li onclick="goToFeatures()">Features</li>
+                    <li onclick="goToUsage()">
+                        Usage
+                    </li>
+                    <li onclick="goToAchievements()">Achievements</li>
+                    <li onclick="goToTeam()">Team</li>
+                </ul>
+    
+            </div>
+            <div>
+                <h4>Features</h4>
+                <ul>
+                    <li onclick="goToRTC()">Real time communication</li>
+                    <li onclick="goToSLT()">Sign language translate</li>
+                    <li onclick="goToTranscription()">Transcription</li>
+                    <li onclick="goToWA()">Wide Applicability</li>
+         
+                </ul>
+                
+            </div>
+            <div class="footer-socials">
+                <ul>
+                   <a href="https://www.instagram.com/showme.hr/" target="_blank"><li>      <img src="images/instagram-footer.png" alt=""></li></a> 
+                    <a href="https://www.tiktok.com/@showme.hr" target="_blank"><li>            <img src="images/ttfooter2.png" alt=""></li></a>
+                    <a href="https://www.youtube.com/@showme_hr" target="_blank">
+                    <li><img src="images/youtube-footer.png" alt=""></li>
+                </a>
+                </ul>
+               
+    
+    
+            </div>
+        </div>
+        <div class="licence">
+            <p>© 2024 - ShowMe</p>
+        </div>
+       
+    </footer>
+    <script src="js/navigation.js"></script>
+</body>
+</html>

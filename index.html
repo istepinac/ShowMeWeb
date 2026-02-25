@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShowMe</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/header-responsive.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="fav/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="fav/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="fav/favicon-16x16.png">
+<link rel="manifest" href="fav/site.webmanifest">
+<link rel="mask-icon" href="fav/safari-pinned-tab.svg" color="#207f61">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+</head>
+<body>
+    <section class="container">
+        <header>
+            <a href="index.html"><img src="images/logo.png" alt=""></a>
+            <nav>
+                <ul>
+                    <li id="goToAbout">
+                        About
+                    </li>
+                    <li id="goToFeatures">Features</li>
+                    <li id="goToUsage">Usage</li>
+                    <li id="goToAchievements">Achievements</li>
+                    <li id="goToTeam">Team</li>
+                </ul>
+            </nav>
+            <button class="buy-now-button" onclick="reserveYourPlace()">
+                Reserve your place!
+            </button>
+        </header>
+        <div id="about" class="about">
+            <div class="about-left">
+                <h1>
+                    Where signs are louder than words!
+                </h1>
+                <p>
+                    Break down communication barriers with our video call service, featuring live sign language translation—connecting everyone, everywhere
+                </p>
+                <div class="about-buttons">
+                    <button class="buy-now-button" onclick="reserveYourPlace()">Reserve your place!</button>
+                    <button onclick="learnMore()">Learn more <i>&#8594;</i>
+                    </button>
+                </div>
+                <div class="socials">
+                    <a href="https://www.instagram.com/showme.hr/" target="_blank">
+                        <img src="images/instagram.png" alt="">
+                        </a>
+                    
+                    <a href="https://www.tiktok.com/@showme.hr" target="_blank">
+                    <img src="images/ttsocial.png" alt="">
+                    </a>
+                    <a href="https://www.youtube.com/@showme_hr" target="_blank">
+                        <img src="images/youtube.png" alt="">
+                        </a>
+                </div>
+            
+            </div>
+            <div class="about-right">
+                <img src="images/laptop-showme.png" alt="">
+            </div>
+        </div>
+
+    </section>
+    <section id="features" class="features container">
+        <div class="features-top">
+            <div class="features-left">
+                <img src="images/feturesguy2.png" alt="">
+            </div>
+            <div class="features-right">
+                <h1>
+                    Explore all that ShowMe has to offer.
+                </h1>
+                <p>Discover the full range of features in ShowMe and see how it can enhance your communication and collaboration.</p>
+            </div>
+        </div>
+        <div class="features-bottom">
+            <div>
+                <img src="images/rtcicon.png" alt="">
+                <h5>Real time communication</h5>
+                <p>Enjoy the real time video communication without any delay</p>
+                <button onclick="goToRTC()">Learn more<i>&#8594;</i></button>
+            </div>
+            <div>
+                <img src="images/signlanguage.png" alt="">
+                <h5>Sign language translate</h5>
+                <p>Translating signs to text so everyone can understand sign language - breaking down barriers and making every conversation inclusive.</p>
+                <button onclick="goToSLT()">Learn more<i>&#8594;</i></button>
+            </div>
+            <div>
+                <img src="images/text-to-speech.png" alt="">
+                <h5>Transcription</h5>
+                <p>Turn your words into text so everyone can “hear” you.</p>
+                <button onclick="goToTranscription()">Learn more<i>&#8594;</i></button>
+            </div>
+            <div>
+                <img src="images/bricon.png" alt="">
+                <h5>Wide Applicability</h5>
+                <p>ShowMe benefits both sign language users and their supporters, promoting inclusivity in various settings.</p>
+                <button onclick="goToWA()">Learn more<i>&#8594;</i></button>
+            </div>
+        
+        </div>
+    </section>
+    <section id="usage" class="usage container">
+        <h1>Empowering businesses and communities worldwide across diverse industries.</h1>
+        <p>ShowMe unites everyone regardless of their ability to speak or hear, by streamlining communications and fostering collaboration in boardrooms, classrooms, operating rooms, and beyond.</p>
+        <div class="usage-cards">
+            <div>
+                <img src="images/education.png" alt="">
+                <h5>Education</h5>
+            </div>
+            <div>
+                <img src="images/healthcare.png" alt="">
+                <h5>Healthcare</h5>
+            </div>
+            <div>
+                <img src="images/goverment.png" alt="">
+                <h5>Government</h5>
+            </div>
+            <div>
+                <img src="images/manufacturing.png" alt="">
+                <h5>Manufacturing</h5>
+            </div>
+            <div>
+                <img src="images/retail.png" alt="">
+                <h5>Retail</h5>
+            </div>
+            <div>
+                <img src="images/financial-icon.png" alt="">
+                <h5>Financial Services</h5>
+            </div>
+        </div>
+    </section>
+    <section id="achievements" class="achievements container">
+        <div class="achievements-split">
+            <div class="achievements-left">
+                <h1>
+                    Our achievements 
+                </h1>
+                <p>Explore our achievements and see how they showcase the impact and success of the ShowMe app.</p>
+            </div>
+            <div class="achievements-right">
+                <div>
+                  <a href="https://www.srednja.hr/ideja-godine/ucenici-mihael-i-ivan-osmislili-aplikaciju-koja-ce-pomoci-gluhima-moze-se-koristiti-globalno/" target="_blank"><img src="images/ideja.JPG" alt="" ></a> 
+                    <h3>Ideja Godine 2024 - 1st place <i>&#127942</i></h3>
+                    <span>(Translated: Idea of the year) </span>
+
+                </div>
+                <div>
+                   <a href="https://digitalniinkubator.eu/2024/07/08/rang-lista-top-15-projekata-2024-ucenici/" target="_blank"><img src="images/digital.JPG" alt=""></a> 
+                    <h3>Digital Innovation Incubator - 1st place <i>&#127942</i></h3>
+
+                    
+
+                </div>
+        
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="team container">
+        <h1>Who we are?</h1>
+        <p>Uncover the people behind the project and see how our team’s passion and expertise drive innovation and success.</p>
+        <div class="team-cards">
+            <div id="ivandic">
+                <img src="images/ivandic.jpg" alt="">
+                <h5>Marin Ivandić</h5>
+                <p>Mentor</p>
+                <img class="linkedin" src="images/linkedin.png" alt="">
+            </div>
+            <div id="stepinac">
+                <img src="images/webstepa.png" alt="">
+                <h5>Ivan Stepinac</h5>
+                <p>Developer</p>
+                <img class="linkedin" src="images/linkedin.png" alt="">
+            </div>
+            <div id="purar">
+                <img src="images/mihiii.png" alt="">
+                <h5>Mihael Purar</h5>
+                <p>Developer</p>
+                <img class="linkedin" src="images/linkedin.png" alt="">
+            </div>
+           
+        </div>
+    </section>
+    <section class="buy-now container">
+        <div class="buy-now-left">
+            <h1>Looks like you've reached the end! <br>
+                How about starting a chat and discovering more with ShowMe?
+
+            </h1>
+            <button class="buy-now-button"onclick="reserveYourPlace()">Reserve your place!</button>
+        </div>
+        <div class="buy-now-right">
+            <img src="images/buyknow-guy.png" alt="">
+        </div>
+    </section>
+    <footer class="container">
+        <div class="footer">
+            <div class="footer1">
+                <a href="index.html"><img src="images/logo.png" alt=""></a>
+                <p>Where signs are louder than words</p>
+            </div>
+            <div>
+                <h4>Quick links</h4>
+                <ul>
+                    <li id="goToAbout2">
+                        About
+                    </li>
+                    <li id="goToFeatures2">Features</li>
+                    <li id="goToUsage2"> 
+                        Usage
+                    </li>
+                    <li id="goToAchievements2">Achievements</li>
+                    <li id="goToTeam2">Team</li>
+                </ul>
+    
+            </div>
+            <div>
+                <h4>Features</h4>
+                <ul>
+                    <li onclick="goToRTC()">Real time communication</li>
+                    <li onclick="goToSLT()">Sign language translate</li>
+                    <li onclick="goToTranscription()">Transcription</li>
+                    <li onclick="goToWA()">Wide Applicability</li>
+         
+                </ul>
+                
+            </div>
+            <div class="footer-socials">
+                <ul>
+                    <a href="https://www.instagram.com/showme.hr/" target="_blank"><li>      <img src="images/instagram-footer.png" alt=""></li></a> 
+                    <a href="https://www.tiktok.com/@showme.hr" target="_blank"><li>            <img src="images/ttfooter2.png" alt=""></li></a>
+                    <a href="https://www.youtube.com/@showme_hr" target="_blank">
+                    <li><img src="images/youtube-footer.png" alt=""></li>
+                </a>
+                </ul>
+               
+    
+    
+            </div>
+        </div>
+        <div class="licence">
+            <p>© 2024 - ShowMe</p>
+        </div>
+       
+    </footer>
+    
+    <script src="js/home.js"></script>    
+    <script src="js/navigation.js"></script>
+</body>
+
+</html>

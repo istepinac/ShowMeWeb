@@ -1,0 +1,40 @@
+@media only screen and (max-width:1024px){
+    header .buy-now-button {
+        border: none;
+        border-radius: 10px;
+        height: 40px;
+        width: 100px;
+        color: white;
+        font-size: 12px;
+        background-color: #207F61;
+    }
+    header li {
+    font-size: 13px;
+    }
+}
+    
+@media only screen and (max-width:768px) {
+    header nav ul {
+        gap: 35px;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+    }
+    
+}
+@media only screen and (max-width:768px) {
+
+    header nav ul{
+        display: none;
+    }
+}
+
+@media only screen and (max-width:320px) {
+
+    header button{
+        display: none;
+    }
+    header{
+        justify-content: center;
+    }
+}
